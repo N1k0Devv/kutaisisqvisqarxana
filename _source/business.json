@@ -1,0 +1,69 @@
+{
+  "@type": "LocalBusiness",
+  "@id": "https://www.qutstone.com/#organization",
+  "name": "ქუთაისის ქვის ქარხანა",
+  "alternateName": [
+    "Kutaisi Stone Factory"
+  ],
+  "url": "https://www.qutstone.com/",
+  "logo": "https://www.qutstone.com/images/logo.png",
+  "image": "https://www.qutstone.com/images/logo.png",
+  "description": "ქუთაისში მდებარე გრანიტის დამუშავების საწარმო, რომელიც 2019 წლიდან აწარმოებს გრანიტის ფილებს, საფეხურებს, ქვაფენილს, ბორდიურს და სხვა ქვის ნაკეთობებს.",
+  "email": "kutaisistonefactoryltd@gmail.com",
+  "telephone": "+995599229733",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ახალგაზრდობის გამზირი N19",
+    "addressLocality": "ქუთაისი",
+    "addressRegion": "იმერეთი",
+    "addressCountry": "GE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 42.2359344,
+    "longitude": 42.7157878
+  },
+  "hasMap": "https://www.google.com/maps/place/%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1+%E1%83%A5%E1%83%95%E1%83%98%E1%83%A1+%E1%83%A5%E1%83%90%E1%83%A0%E1%83%AE%E1%83%90%E1%83%9C%E1%83%90/@42.2359344,42.7132129,645m/data=!3m2!1e3!4b1!4m6!3m5!1s0x405ced59ad1080a3:0xcfffdd5f8b662e56!8m2!3d42.2359344!4d42.7157878!16s%2Fg%2F11ksnw4jhv",
+  "areaServed": {
+    "@type": "Country",
+    "name": "საქართველო"
+  },
+  "foundingDate": "2019",
+  "knowsAbout": [
+    "გრანიტის დამუშავება",
+    "გრანიტის ფილები",
+    "გრანიტის საფეხურები",
+    "ქვაფენილი",
+    "გრანიტის ზედაპირები",
+    "ქვის საამქრო",
+    "საფლავის ქვა",
+    "ბორდიური",
+    "მემორიალური ნაკეთობები",
+    "კურსების ქვა"
+  ],
+  "sameAs": [
+    "https://www.google.com/maps/place/%E1%83%A5%E1%83%A3%E1%83%97%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1+%E1%83%A5%E1%83%95%E1%83%98%E1%83%A1+%E1%83%A5%E1%83%90%E1%83%A0%E1%83%AE%E1%83%90%E1%83%9C%E1%83%90/@42.2359344,42.7132129,645m/data=!3m2!1e3!4b1!4m6!3m5!1s0x405ced59ad1080a3:0xcfffdd5f8b662e56!8m2!3d42.2359344!4d42.7157878!16s%2Fg%2F11ksnw4jhv",
+    "https://www.facebook.com/profile.php?id=100088853137969",
+    "https://www.instagram.com/qutaisisqvisqarxana/"
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+995599229733",
+      "availableLanguage": [
+        "ka"
+      ],
+      "areaServed": "GE"
+    },
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "telephone": "+995595638828",
+      "availableLanguage": [
+        "ka"
+      ],
+      "areaServed": "GE"
+    }
+  ]
+}
