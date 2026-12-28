@@ -3,6 +3,18 @@ document.documentElement.classList.add('js');
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 
+// Counts calls, messages and directions. Works only when _source/facts.mjs has a GoatCounter code.
+function track(action) {
+  if (window.goatcounter?.count) window.goatcounter.count({path: action + location.pathname, title: action, event: true});
+}
+document.addEventListener('click', e => {
+  const link = e.target.closest?.('a[href]');
+  if (!link) return;
+  const href = link.getAttribute('href');
+  const action = href.startsWith('tel:') ? 'call' : href.startsWith('sms:') ? 'sms' : href.startsWith('mailto:') ? 'email' : href.includes('google.com/maps') ? 'directions' : '';
+  if (action) track(action);
+});
+
 const menu = $('#menu');
 const toggle = $('.menu-toggle');
 function setMenu(open) {
@@ -186,6 +198,7 @@ if (form) {
     const subject = 'ფასის მოთხოვნა — ' + productName();
     const link = 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message());
     feedback.textContent = 'თუ ელფოსტა არ გაიხსნა, დააკოპირეთ ტექსტი და მოგვწერეთ მისამართზე ' + email;
+    track('quote-email');
     location.href = link;
   });
   $('[data-copy]').addEventListener('click', async () => {

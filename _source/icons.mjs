@@ -16,6 +16,8 @@ const paths={
  check:'<path d="M4 12l5 5 11-11"/>',
  factory:'<path d="M2 21V10l7-4v4l7-4v6h6v9zM17 12l1-10h3l.8 10M6 16h1m4 0h1m4 0h1"/>',
  down:'<path d="m6 9 6 6 6-6"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.4 2"/>',
+ star:'<path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.7l6.2-.9z"/>',
  list:'<path d="M9 5h12M9 12h12M9 19h12M3 5h.5M3 12h.5M3 19h.5"/>',
  instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
  facebook:'<path fill="currentColor" stroke="none" d="M14 22v-9h3l.5-3.5H14V7c0-1.1.3-1.9 1.9-1.9h2V2.2C17.4 2.1 16.3 2 15 2c-3.1 0-5 1.9-5 5v2.5H7V13h3v9z"/>'

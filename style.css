@@ -32,7 +32,7 @@ h1,h2,.brand{text-transform:uppercase}
 h1{font-size:clamp(2.1rem,3vw,3rem)}
 h2{font-size:clamp(1.85rem,2.55vw,2.5rem)}
 h3{font-size:1.25rem}
-.btn,.see-all,.tel,.mail,.address,.social,.social a,.actions,.card-actions a{display:inline-flex;align-items:center;gap:10px}
+.btn,.see-all,.tel,.mail,.address,.hours,.review,.social,.social a,.actions,.card-actions a{display:inline-flex;align-items:center;gap:10px}
 .btn,.see-all,.tel,.head-phone,.card-actions a{font-weight:700}
 .btn{min-height:51px;justify-content:center;padding:12px 21px;border:1.5px solid transparent;border-radius:7px;line-height:1.35;text-align:center}
 .btn.gold{background:var(--gold);color:#171a1c}
@@ -42,9 +42,11 @@ h3{font-size:1.25rem}
 .btn.dark{background:var(--ink);color:white}
 .btn.dark:hover{background:#363b3d}
 .tel{font-family:Arial,sans-serif;font-size:1.125rem;letter-spacing:.005em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tel:not(.btn):hover,.mail:hover,.address:hover,.social a:hover,.site-footer nav a:hover,.see-all:hover,.quick-links a:hover,.card-actions a:hover{text-decoration:underline;text-underline-offset:5px}
+.tel:not(.btn):hover,.mail:hover,.address:hover,.review:hover,.social a:hover,.site-footer nav a:hover,.see-all:hover,.quick-links a:hover,.card-actions a:hover{text-decoration:underline;text-underline-offset:5px}
 .mail span{font-family:Arial,sans-serif;overflow-wrap:anywhere;min-width:0}
 .actions{gap:14px;flex-wrap:wrap}
+.text-link{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
+.text-link:hover{text-decoration-color:currentColor}
 .site-header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid #e7e7e7}
 .page-index .site-header{border-color:transparent}
 .header-row,.header-row nav,.brand,.section-head,.cta-wrap,.dialog-head,.card-title,.tools,.card-actions,.foot-base{
@@ -97,6 +99,10 @@ h3{font-size:1.25rem}
 .split>img{width:100%;height:100%;min-height:370px;max-height:530px;object-fit:cover;border-radius:var(--round)}
 .prose p,.intro,.measure p,.empty p,.three p,.location p{color:var(--muted);font-size:1.075rem;line-height:1.75;margin-top:16px}
 .prose .address{font-weight:700;margin-top:24px}
+.time{white-space:nowrap}
+.prose .hours{display:flex;font-weight:700;margin-top:14px}
+.workshop{padding-block:12px 76px}
+.workshop .hours{margin-top:24px}
 .prose .actions,.spec .actions,.missing .actions{margin-top:28px}
 .steps{list-style:none;padding:0;margin-top:24px}
 .steps li{display:flex;align-items:flex-start;gap:16px}
@@ -111,7 +117,8 @@ summary::-webkit-details-marker{display:none}
 summary .i-plus{margin-left:auto}
 details[open] .i-plus{transform:rotate(45deg)}
 .faq details p{padding:0 26px 22px 0;color:var(--muted);line-height:1.8}
-.faq details p a{color:var(--ink);font-weight:700;white-space:nowrap}
+.faq details p a{color:var(--ink);font-weight:700}
+.faq details p a[href^="tel:"]{white-space:nowrap}
 .cta{background:#f4f4f3;padding-block:51px}
 .cta h2{font-size:clamp(1.5rem,2vw,2.15rem)}
 .cta-wrap{gap:26px}
@@ -166,6 +173,11 @@ figcaption,.helper,.partner{font-size:.92rem;color:var(--muted);line-height:1.6}
 .fields input{margin-top:6px}
 #area{display:block;font-weight:700;margin:14px 0 4px}
 .spec>.helper{margin-top:16px}
+.price-from{margin-top:16px;font-weight:700;font-size:1.15rem}
+.guide{border-top:1px solid var(--edge);padding-block:44px 56px}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,5.5vw,90px);margin-top:26px}
+.guide h3{font-size:1.17rem}
+.guide p{margin-top:8px;color:var(--muted);line-height:1.75}
 .related{padding-block:44px 60px;border-top:1px solid var(--edge)}
 .viewer{background:transparent;overflow:visible;width:auto;max-width:94vw;max-height:94dvh}
 .viewer::backdrop{background:#0f1113f2}
@@ -186,7 +198,9 @@ figcaption,.helper,.partner{font-size:.92rem;color:var(--muted);line-height:1.6}
 .phone-list{display:flex;flex-direction:column;gap:13px;margin:6px 0}
 .phone-list .tel{font-size:1.53rem;gap:14px}
 .phone-list .icon{width:26px;color:#985d00}
-.contact-details .mail,.contact-details .address{font-size:1.08rem;max-width:100%}
+.contact-details .mail,.contact-details .address,.contact-details .hours{font-size:1.08rem;max-width:100%}
+.review{font-weight:700}
+.review .icon{color:#985d00}
 .social{gap:20px;font:700 1rem Arial,sans-serif}
 .social a{gap:6px;min-height:40px}
 .location{align-items:center}
@@ -237,6 +251,7 @@ input::placeholder,textarea::placeholder{color:#6c7379}
 .foot-main .mail{font-size:.94rem;max-width:100%}
 .foot-main .address{align-items:flex-start;line-height:1.7}
 .foot-main .address .icon{margin-top:3px}
+.foot-main .hours{line-height:1.7}
 .foot-base{padding:21px 0 24px;border-top:1px solid #ffffff2b;color:#c2c6c9;font-size:.875rem;gap:20px}
 /* Narrow screens */
 @media(max-width:1200px){
@@ -299,6 +314,7 @@ input::placeholder,textarea::placeholder{color:#6c7379}
  .hero h1{font-size:5.45vw}
  .hero-photo{object-position:65% center}
  .split,.contact-cols,.location,.faq-section{grid-template-columns:1fr;gap:32px}
+ .workshop{padding-block:0 48px}
  .split>img{height:auto;max-height:370px;min-height:0}
  .how,.faq-section{padding-block:48px}
  .prose .actions{flex-direction:row}
@@ -335,6 +351,8 @@ input::placeholder,textarea::placeholder{color:#6c7379}
  .main-photo{aspect-ratio:1.48}
  .thumbs{margin:13px 0 8px}
  .three{grid-template-columns:1fr;gap:28px}
+ .guide{padding-block:32px 40px}
+ .guide-grid{grid-template-columns:1fr;gap:24px;margin-top:20px}
  .spec .actions{flex-direction:row}
  .three img{aspect-ratio:1.7}
  .quote-buttons .sms{display:inline-flex}
@@ -357,7 +375,8 @@ input::placeholder,textarea::placeholder{color:#6c7379}
  .head-phone .icon{width:17px;height:17px}
  .js .menu-toggle{width:40px;height:44px}
  .hero{min-height:505px;align-items:end}
- .hero-photo{object-position:83% 38%;height:77%}
+ .hero{overflow:hidden}
+ .hero-photo{object-position:72% center;height:100%;top:-16%}
  .hero::before{background:linear-gradient(0deg,#14181b 23%,rgba(15,19,22,.94) 34%,rgba(15,19,22,.7) 57%,rgba(12,15,18,.06) 84%),linear-gradient(90deg,#0d111564,transparent)}
  .hero-inner{padding-block:180px 35px}
  .short-label{display:inline}
@@ -386,7 +405,7 @@ input::placeholder,textarea::placeholder{color:#6c7379}
  .home-grid .card-title h3{font-size:1rem;line-height:1.42;overflow-wrap:anywhere}
  .quick-links{margin-top:18px;padding-top:14px;gap:5px 18px}
  .quick-links a{font-size:.9rem;line-height:1.55}
- .how .actions,.about .actions,.spec .actions,.missing .actions{flex-direction:column;align-items:stretch;display:flex;gap:12px}
+ .how .actions,.workshop .actions,.about .actions,.spec .actions,.missing .actions{flex-direction:column;align-items:stretch;display:flex;gap:12px}
  .how,.faq-section{padding-block:38px}
  .faq-section{gap:18px}
  .faq summary{font-size:1rem}
@@ -400,7 +419,7 @@ input::placeholder,textarea::placeholder{color:#6c7379}
  .tools{margin-block:20px}
  .empty .tel{margin:14px 0 0}
  .contact-quote{padding:22px 16px}
- .contact-details .mail,.contact-details .address{font-size:1rem}
+ .contact-details .mail,.contact-details .address,.contact-details .hours{font-size:1rem}
  .phone-list .tel{font-size:1.34rem}
  .dialog-head{padding:14px 16px 10px 20px}
  .dialog-head h2,.contact-quote h2{font-size:1.38rem}
